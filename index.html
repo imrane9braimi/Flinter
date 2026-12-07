@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flinter — your own AI workspace, on your machine</title>
+    <meta
+      name="description"
+      content="Flinter is a local-first AI desktop app for Windows: chat, image studio, projects and a coding launcher across 454 providers, with your own keys. Free, private, no account."
+    />
+    <meta name="theme-color" content="#faf9f5" />
+    <meta property="og:title" content="Flinter — your own AI workspace, on your machine" />
+    <meta
+      property="og:description"
+      content="Chat, image studio and FlinterCode in one local desktop app. 454 providers, offline mode, no account, no telemetry."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="#top" aria-label="Flinter home">
+          <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+            <g transform="rotate(-32 12 12)">
+              <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" />
+              <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(90 12 12)" />
+              <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(180 12 12)" />
+              <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(270 12 12)" />
+            </g>
+          </svg>
+          <span>Flinter</span>
+          <span class="brand__ver">1.0.0.1</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="#setup">Setup</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="btn btn--primary btn--sm" href="#download">Download</a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ── Hero ─────────────────────────────────────────────────────── -->
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Local-first AI desktop · Windows 10/11</p>
+            <h1>Your own AI workspace.<br /><em>On your machine.</em></h1>
+            <p class="lede">
+              Flinter puts a full chat, image studio, projects and a coding launcher on your
+              desktop — routed across <strong>454 providers</strong> with your own keys.
+              One folder. No account. No telemetry.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="#download">
+                <span>Download for Windows</span>
+                <span class="btn__meta">v1.0.0.1 · <span data-size="portable">151 MB</span></span>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#features">See what's inside</a>
+            </div>
+
+            <ul class="trust">
+              <li>Portable ZIP — nothing to install</li>
+              <li>Free providers work without a key</li>
+              <li>Your data stays in your user folder</li>
+            </ul>
+          </div>
+
+          <!-- Decorative product preview, built from the app's own layout. -->
+          <div class="hero__art" aria-hidden="true">
+            <div class="glow"></div>
+            <div class="window">
+              <div class="window__bar">
+                <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
+                <span class="window__title">Flinter</span>
+              </div>
+              <div class="window__body">
+                <aside class="mock-side">
+                  <div class="mock-brand">
+                    <svg viewBox="0 0 24 24"><g transform="rotate(-32 12 12)"><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(90 12 12)" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(180 12 12)" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(270 12 12)" /></g></svg>
+                    <span>Flinter</span>
+                    <b>PRO</b>
+                  </div>
+                  <div class="mock-new">＋ &nbsp;New chat</div>
+                  <div class="mock-group">Today</div>
+                  <div class="mock-conv is-active">Release notes, tightened</div>
+                  <div class="mock-conv">Image studio prompts</div>
+                  <div class="mock-conv">Refactor the upload route</div>
+                  <div class="mock-group">Yesterday</div>
+                  <div class="mock-conv">Compare two SQL queries</div>
+                  <div class="mock-conv">Launch announcement draft</div>
+                  <div class="mock-account">
+                    <span class="mock-avatar">i</span>
+                    <div><strong>imrane</strong><small>Local account</small></div>
+                  </div>
+                </aside>
+
+                <div class="mock-chat">
+                  <div class="mock-head">
+                    <span>Chat</span>
+                    <div class="mock-chips">
+                      <span class="chip chip--free">Free · no key needed</span>
+                      <span class="chip">groq · qwen3.8-27b</span>
+                    </div>
+                  </div>
+                  <div class="mock-thread">
+                    <div class="mock-msg mock-msg--user">
+                      <p>Turn these release notes into three bullets a customer would actually read.</p>
+                    </div>
+                    <div class="mock-msg mock-msg--ai">
+                      <div class="mock-ai-head">
+                        <svg viewBox="0 0 24 24"><g transform="rotate(-32 12 12)"><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(90 12 12)" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(180 12 12)" /><path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(270 12 12)" /></g></svg>
+                        <span>Flinter</span>
+                      </div>
+                      <p><strong>Replies are faster.</strong> Pinned providers now get 30 seconds to answer before the app gives up.</p>
+                      <p><strong>Your pick is honoured.</strong> Choose Groq and only Groq runs — no mystery replies from another provider.</p>
+                      <p><strong>One-click deletes.</strong> The ✕ on a conversation removes it immediately.</p>
+                      <div class="mock-meta">groq · qwen/qwen3.8-27b · 1.2s</div>
+                    </div>
+                  </div>
+                  <div class="mock-composer">
+                    <span>Reply to Flinter…</span>
+                    <div class="mock-send">↑</div>
+                  </div>
+                  <div class="mock-disclaimer">Flinter runs locally. Providers you choose receive the prompts you send.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Stats strip ──────────────────────────────────────────────── -->
+      <section class="strip" aria-label="Flinter by the numbers">
+        <div class="wrap strip__inner">
+          <div><strong>454</strong><span>catalogue entries</span></div>
+          <div><strong>276</strong><span>chat providers</span></div>
+          <div><strong>2,798</strong><span>chat models</span></div>
+          <div><strong>178</strong><span>media models</span></div>
+          <div><strong>0</strong><span>telemetry calls</span></div>
+        </div>
+      </section>
+
+      <!-- ── Features ─────────────────────────────────────────────────── -->
+      <section class="section" id="features">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker">What's inside</p>
+            <h2>Everything a desktop AI client should be. Nothing it shouldn't.</h2>
+            <p class="section__lede">
+              One window for chatting, generating images, keeping project context and launching a
+              coding agent — with the routing layer that makes hundreds of providers behave like one.
+            </p>
+          </header>
+
+          <div class="features">
+            <article class="feature feature--wide reveal">
+              <div class="feature__copy">
+                <span class="feature__icon">↯</span>
+                <h3>One chat, every provider</h3>
+                <p>
+                  Auto quietly fails over when a free tier is throttled. Pick a provider explicitly
+                  and only that provider answers — or tells you exactly why it couldn't. No silent
+                  substitutions.
+                </p>
+                <ul class="ticks">
+                  <li>Streaming replies with reasoning and token usage</li>
+                  <li>Anthropic- and OpenAI-compatible gateway on port 20128</li>
+                  <li>Per-conversation provider and model pinning</li>
+                </ul>
+              </div>
+              <div class="feature__panel feature__panel--route" aria-hidden="true">
+                <div class="route-row"><span class="route-dot route-dot--on"></span>groq<em>qwen3.8-27b</em><b>204 ms</b></div>
+                <div class="route-row"><span class="route-dot route-dot--on"></span>pollinations<em>openai</em><b>812 ms</b></div>
+                <div class="route-row is-dim"><span class="route-dot"></span>ovhcloud<em>rate-limited</em><b>429</b></div>
+                <div class="route-row is-dim"><span class="route-dot"></span>cloudflare<em>unavailable</em><b>405</b></div>
+                <div class="route-note">Auto picks the next healthy route. A pinned route is never swapped.</div>
+              </div>
+            </article>
+
+            <article class="feature reveal">
+              <span class="feature__icon">◉</span>
+              <h3>Image studio</h3>
+              <p>
+                Generate and edit images alongside the conversation. Nano Banana is preferred when
+                a key is present, with keyless routes as the fallback.
+              </p>
+              <div class="swatches" aria-hidden="true">
+                <span class="swatch swatch--a"></span>
+                <span class="swatch swatch--b"></span>
+                <span class="swatch swatch--c"></span>
+              </div>
+            </article>
+
+            <article class="feature reveal">
+              <span class="feature__icon">▤</span>
+              <h3>Projects &amp; memory</h3>
+              <p>
+                Project instructions, artifacts, saved memory and uploaded files stay scoped to the
+                account that created them.
+              </p>
+            </article>
+
+            <article class="feature reveal">
+              <span class="feature__icon">⌘</span>
+              <h3>FlinterCode</h3>
+              <p>
+                A one-click terminal coding launcher already wired to the local gateway. Claude Code
+                and any OpenAI-compatible tool can point at it too.
+              </p>
+            </article>
+
+            <article class="feature reveal">
+              <span class="feature__icon">◌</span>
+              <h3>Offline mode</h3>
+              <p>
+                Point Flinter at a local model server and it becomes a hard boundary: cloud
+                providers are not eligible, and video uploads are blocked before a request leaves.
+              </p>
+            </article>
+
+            <article class="feature feature--wide feature--privacy reveal">
+              <div class="feature__copy">
+                <span class="feature__icon">⬡</span>
+                <h3>Local by default. Private by construction.</h3>
+                <p>
+                  Accounts, conversations, images and credentials live in a local SQLite database.
+                  Provider requests go from this machine straight to the provider. Flinter has no
+                  server that sees your prompts, and no analytics endpoint to phone home to.
+                </p>
+                <ul class="ticks">
+                  <li>Every account's conversations are isolated on the server side</li>
+                  <li>Incognito conversations are not written to the database</li>
+                  <li>API keys are stored locally and sent only to their provider</li>
+                </ul>
+              </div>
+              <div class="feature__panel feature__panel--data" aria-hidden="true">
+                <div class="data-head">This machine</div>
+                <div class="data-path">%USERPROFILE%\.claude-flow-free</div>
+                <div class="data-row"><span>conversations</span><b>local</b></div>
+                <div class="data-row"><span>images</span><b>local</b></div>
+                <div class="data-row"><span>provider keys</span><b>local</b></div>
+                <div class="data-row"><span>Flinter cloud</span><b class="is-off">none</b></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Download ─────────────────────────────────────────────────── -->
+      <section class="section section--download" id="download">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker">Download</p>
+            <h2>Flinter 1.0.0.1 for Windows</h2>
+            <p class="section__lede">
+              Windows 10 or 11, 64-bit. The ZIP is about 151 MB and the extracted folder is about
+              323 MB. The portable build is the recommended download: it needs no installer and can
+              be removed by deleting its folder.
+            </p>
+          </header>
+
+          <div class="downloads">
+            <article class="dl-card dl-card--primary reveal">
+              <div class="dl-card__top">
+                <span class="pill pill--rec">Recommended</span>
+                <span class="dl-card__kind">Portable ZIP</span>
+              </div>
+              <h3>Flinter portable</h3>
+              <p class="dl-card__desc">
+                Unzip anywhere, run <code>Flinter.exe</code>. Uses the trusted stock Electron
+                launcher, which avoids the Smart App Control block that affects the unsigned
+                installer.
+              </p>
+              <dl class="dl-meta">
+                <div><dt>Version</dt><dd>1.0.0.1</dd></div>
+                <div><dt>Size</dt><dd data-size="portable">151 MB</dd></div>
+                <div><dt>Requires</dt><dd>Windows 10/11 x64</dd></div>
+              </dl>
+              <a class="btn btn--primary btn--block" href="downloads/Flinter-1.0.0.1-win-x64.zip" data-download="portable" download>
+                Download portable ZIP
+              </a>
+              <p class="dl-card__hint">No install · no admin rights · delete the folder to uninstall</p>
+            </article>
+
+            <article class="dl-card reveal">
+              <div class="dl-card__top">
+                <span class="pill">Installer</span>
+                <span class="dl-card__kind">Setup EXE</span>
+              </div>
+              <h3>Flinter setup</h3>
+              <p class="dl-card__desc">
+                A standard per-user install with Start Menu and desktop shortcuts. Choose a custom
+                install folder if you want one.
+              </p>
+              <dl class="dl-meta">
+                <div><dt>Version</dt><dd>1.0.0.1</dd></div>
+                <div><dt>Size</dt><dd data-size="installer">116 MB</dd></div>
+                <div><dt>Requires</dt><dd>Windows 10/11 x64</dd></div>
+              </dl>
+              <a class="btn btn--ghost btn--block" href="downloads/Flinter-Setup-1.0.0.1.exe" data-download="installer" download>
+                Download setup EXE
+              </a>
+              <p class="dl-card__hint dl-card__hint--warn">
+                Unsigned. If Smart App Control blocks it, use the portable ZIP instead.
+              </p>
+            </article>
+          </div>
+
+          <div class="verify reveal">
+            <div class="verify__head">
+              <div>
+                <h3>Verify your download</h3>
+                <p>Compare the SHA-256 of the file you saved. Checksums are also in the manifest.</p>
+              </div>
+              <a class="text-link" href="downloads/manifest.json" target="_blank" rel="noopener">manifest.json ↗</a>
+            </div>
+
+            <div class="checks">
+              <div class="check">
+                <div class="check__name">Portable ZIP</div>
+                <div class="check__file">Flinter-1.0.0.1-win-x64.zip · <span data-size="portable">151 MB</span></div>
+                <div class="check__hash">
+                  <code data-sha="portable">Loading checksum…</code>
+                  <button class="copy" type="button" data-copy="portable" aria-label="Copy portable checksum">Copy</button>
+                </div>
+              </div>
+              <div class="check">
+                <div class="check__name">Setup EXE</div>
+                <div class="check__file">Flinter-Setup-1.0.0.1.exe · <span data-size="installer">116 MB</span></div>
+                <div class="check__hash">
+                  <code data-sha="installer">Loading checksum…</code>
+                  <button class="copy" type="button" data-copy="installer" aria-label="Copy installer checksum">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <pre class="codeblock"><code>Get-FileHash .\Flinter-1.0.0.1-win-x64.zip -Algorithm SHA256</code></pre>
+          </div>
+
+          <p class="fineprint reveal">
+            The application is free. Provider usage is billed by the provider you choose, if it
+            charges at all; free tiers and keyless routes are included. Flinter is not affiliated
+            with Anthropic, Google, Groq or any listed provider.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── Setup ────────────────────────────────────────────────────── -->
+      <section class="section" id="setup">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker">First run</p>
+            <h2>Running in about a minute</h2>
+            <p class="section__lede">No account to create online. No key required to start.</p>
+          </header>
+
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__num">01</span>
+              <h3>Download and unzip</h3>
+              <p>Save the portable ZIP, right-click → Extract All, and put the folder wherever you keep apps.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num">02</span>
+              <h3>Run Flinter.exe</h3>
+              <p>
+                If Windows shows “Windows protected your PC”, choose <strong>More info</strong> then
+                <strong>Run anyway</strong>. The build is not code-signed.
+              </p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num">03</span>
+              <h3>Chat — add a key when you want more</h3>
+              <p>
+                The app opens with free providers ready. Add a free Groq or Gemini key under
+                Providers for faster, more reliable replies.
+              </p>
+            </li>
+          </ol>
+
+          <div class="freebar reveal">
+            <div>
+              <h3>Free keys take two minutes</h3>
+              <p>
+                Both providers have a free tier and no card requirement. Paste the key into
+                Providers inside Flinter; it stays on this machine.
+              </p>
+            </div>
+            <div class="freebar__links">
+              <a class="btn btn--ghost btn--sm" href="https://console.groq.com/keys" target="_blank" rel="noopener">Get a Groq key ↗</a>
+              <a class="btn btn--ghost btn--sm" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Get a Gemini key ↗</a>
+            </div>
+          </div>
+
+          <div class="providers reveal">
+            <div class="providers__head">
+              <h3>Works without a key</h3>
+              <p>These routes are built in. Availability varies by upstream, which is why Auto exists.</p>
+            </div>
+            <div class="chips">
+              <span class="chip">cloudflare-playground</span>
+              <span class="chip">duckduckgo-web</span>
+              <span class="chip">kilo-gateway</span>
+              <span class="chip">ovhcloud</span>
+              <span class="chip">pollinations</span>
+              <span class="chip">uc</span>
+              <span class="chip">uncloseai</span>
+              <span class="chip">veoaifree-web</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── FAQ ──────────────────────────────────────────────────────── -->
+      <section class="section section--faq" id="faq">
+        <div class="wrap wrap--narrow">
+          <header class="section__head reveal">
+            <p class="kicker">Questions</p>
+            <h2>Good to know before you install</h2>
+          </header>
+
+          <div class="faq reveal">
+            <details open>
+              <summary>Is Flinter really free?</summary>
+              <p>
+                The desktop app and gateway are free and run locally. There is no subscription and
+                no Flinter account server. What you pay, if anything, is whatever your chosen
+                provider charges for usage. Free tiers and keyless routes are built in.
+              </p>
+            </details>
+            <details>
+              <summary>Do I need an API key?</summary>
+              <p>
+                No. Keyless free providers are available in the provider menu. A free Groq or
+                Gemini key makes replies faster and much more reliable, and unlocks better models.
+                Keys are stored locally and sent only to that provider.
+              </p>
+            </details>
+            <details>
+              <summary>Where does my data live?</summary>
+              <p>
+                In <code>%USERPROFILE%\.claude-flow-free</code> — a local SQLite database plus
+                uploaded files and images. Accounts are isolated from each other. Delete that
+                folder to remove everything.
+              </p>
+            </details>
+            <details>
+              <summary>Can I use it fully offline?</summary>
+              <p>
+                Yes, with a local model server (Ollama, LM Studio, llama.cpp and similar). Offline
+                mode is a hard boundary: only the saved local provider is eligible, and video is
+                rejected before a request is made.
+              </p>
+            </details>
+            <details>
+              <summary>Why does Windows warn about the installer?</summary>
+              <p>
+                The setup executable is not code-signed, so Smart App Control and SmartScreen may
+                block it. The portable ZIP avoids that by running the same app through the stock
+                Electron launcher. If you use the installer and see a warning, choose “More info →
+                Run anyway”, or switch to the portable build.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work with Claude Code and other tools?</summary>
+              <p>
+                The local gateway speaks both the Anthropic Messages API and the OpenAI API at
+                <code>http://127.0.0.1:20128</code>. FlinterCode opens a terminal already wired to
+                it, and any client that accepts a custom base URL can use it too.
+              </p>
+            </details>
+            <details>
+              <summary>How do I uninstall it?</summary>
+              <p>
+                Portable: close Flinter and delete its folder. Installer: use Settings → Apps →
+                Installed apps → Flinter. Your local data folder is separate and can be deleted
+                when you no longer want the history.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="#top">
+            <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+              <g transform="rotate(-32 12 12)">
+                <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" />
+                <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(90 12 12)" />
+                <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(180 12 12)" />
+                <path d="M12 12C12.4 8.9 13.3 6.4 16.6 4.6C17.8 7 16.6 10 14.1 11.6C13.5 12 12.7 12 12 12Z" transform="rotate(270 12 12)" />
+              </g>
+            </svg>
+            <span>Flinter</span>
+          </a>
+          <p>Your own AI workspace, on your machine.</p>
+        </div>
+        <div class="site-footer__cols">
+          <div>
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#download">Download</a>
+            <a href="#setup">Setup</a>
+          </div>
+          <div>
+            <h4>Help</h4>
+            <a href="#faq">FAQ</a>
+            <a href="downloads/manifest.json">Release manifest</a>
+            <a href="#download">Checksums</a>
+          </div>
+        </div>
+        <div class="site-footer__base">
+          <span>Version 1.0.0.1 · Stable</span>
+          <span>Windows 10/11 x64</span>
+          <span>© <span id="year">2026</span> Flinter</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
